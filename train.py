@@ -2,13 +2,13 @@ import argparse
 import tensorflow as tf
 from dataset import load_data
 from model import build_unet
-from model_resunet import build_resunet
+
 def train():
     # 1. Argument Parser: Kaggle theke path pathanor jonno
     parser = argparse.ArgumentParser()
     parser.add_argument("--img_dir", type=str, required=True, help="Path to images")
     parser.add_argument("--mask_dir", type=str, required=True, help="Path to masks")
-    parser.add_argument("--model_name", type=str, default="unet", help="Select model: unet or resunet")
+    
     parser.add_argument("--epochs", type=int, default=20, help="Number of epochs")
     args = parser.parse_args()
 
